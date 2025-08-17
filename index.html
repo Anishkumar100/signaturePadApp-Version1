@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Practice App</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Signature Practice Pad</h1>
+        <p class="instructions">Sign in the box below. Use +/- to adjust size and the color picker to change ink color.</p>
+        <canvas id="canvas" class="signature-pad" width="800" height="300"></canvas>
+        
+        <div class="toolbox">  
+            <button id="decrease" title="Decrease size">-</button>   
+            <span id="size">10</span>
+            <button id="increase" title="Increase size">+</button>  
+            <input type="color" id="color" title="Choose ink color"> 
+            <button id="clear" title="Clear canvas">X</button> 
+        </div>
+       
+    </div>
+   
+    <div id="saveBtnDiv">
+
+        <button id="saveBtn">Save Signature</button>
+        </div>
+    <a href="https://anishkumarversion1.netlify.app/"><button id="about">About The Developer</button></a>
+    <script src="index.js"></script>
+</body>
+</html>
